@@ -7,6 +7,7 @@ Welcome to the Aphrodite wiki!
 * [[Features]]
 * [[System Requirements]]
 * [[Building/Setup|Setup]]
+* [[Quick Start]]
 
 # Reference
 * Core concepts
