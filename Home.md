@@ -2,9 +2,11 @@
 
 Welcome to the Aphrodite wiki!
 
-# Building and Setup
-* [[Setup]]
-* [[Building]]
+# Basics
+* [[Home]]
+* [[Features]]
+* [[System Requirement]]
+* [[Building/Setup|Setup]]
 
 # Reference
 * Core concepts
