@@ -22,7 +22,7 @@ Welcome to the Aphrodite wiki!
   * [[Debug]]
   * [[Events]]
   * [[ImGui]]
-  * [[Math Output]]
+  * [[Math]]
   * [[Renderer]]
   * [[Scene]]
   * [[Platform]]
