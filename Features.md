@@ -1,5 +1,3 @@
-# Features
-
 * **Project**
   * Written in modern C++
   * Use shell && Python scripts for project generation
