@@ -71,3 +71,7 @@ Welcome to the Aphrodite wiki!
       * [[UIPagedPane]]
       * [[UIScrollPane]]
       * [[UITextInput]]
+
+# Useful Links
+
+* [npchitman's blog](https://npchitman.com)
