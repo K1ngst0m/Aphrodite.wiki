@@ -12,7 +12,8 @@ Welcome to the Aphrodite wiki!
 # Reference
 * Core concepts
   * [[Main Loop]]
-  * [[Layers]]
+  * [[Layer System]]
+  * [[Event System]]
   * [[Resources/Assets]]
 
 * APIs
